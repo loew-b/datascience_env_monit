@@ -57,9 +57,9 @@ Here, we want to focus on extreme temperatures and extreme discharge values.
 ## read DWD daily precip data
 
 # long term data Freiburg
-fileVector <- "data/tageswerte_RR_01443_18740101_20251231_hist/produkt_nieder_tag_18740101_20251231_01443.txt"
+fileVector <- "data/raw/tageswerte_RR_01443_18740101_20251231_hist/produkt_nieder_tag_18740101_20251231_01443.txt"
 
-data <-read.table(fileVector,sep=';', header=TRUE, row.names = NULL)
+data <- read.table(fileVector,sep=';', header=TRUE, row.names = NULL)
 
 # replace missing values
 wo_na <- which(data$RS == -999)
@@ -211,7 +211,7 @@ AM series are typically modeled using generalized extreme value (GEV) distributi
 
 The GEV distribution used to model BM and AM series is defined as
 
-$G(z)=\text{exp} \{-[1+\xi(\frac{z-\mu}{\sigma})]^{-1/\xi}\}$, where $\mu$ is the location parameter, $\sigma$ the scale parameter, and $\xi$ the shape parameter.
+$G(z)=\text{exp} \left\{-[1+\xi(\frac{z-\mu}{\sigma})]^{-1/\xi}\right\}$, where $\mu$ is the location parameter, $\sigma$ the scale parameter, and $\xi$ the shape parameter.
 
 Depending on the value of the form of the tail and therefore the shape parameter $\xi$, the distribution belongs to the Gumbel, Frechet and Weibull family.
 Each family has a location and scale parameter and the Frechet and Weibull families have an additional shape parameter.
