@@ -114,3 +114,6 @@
 38  Spang, Anna
     fluxnet-shuttle download -f data/snapshots/fluxnet_shuttle_snapshot_*.csv -s CN-Dzo US-Ho2 FR-Nzn BJ-Db1 AU-Fle -o data/raw
 
+39 Löw, Ben
+   fluxnet-shuttle download -f data/snapshots/fluxnet_shuttle_snapshot_*.csv -s FR-Pue CA-Ca3 AU-Rig CN-Nmn US-WHS -o data/raw
+

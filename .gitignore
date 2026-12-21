@@ -23,3 +23,5 @@ data/processed/*
 data/external/*
 data/tower-sets.csv
 Rplots.pdf
+# Large scripts
+scripts/block08/chronos-2/
