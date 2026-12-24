@@ -2,7 +2,7 @@
 
 In Blocks 6 and 7, we showed you how to test whether a time series is stationary and how to estimate the probability of extremes. In this report you apply both to the climate of **your five flux towers**.
 
-The report is worth **40 % of your final grade**. Hand in on ILIAS **before Friday 8 January 2027, 8:30**:
+The report is worth **40 % of your final grade**. Hand in on ILIAS **before Friday 15 January 2027, 12:00 pm**:
 
 - the rendered HTML report,
 - the link to your fork on GitHub with the report's source (`.qmd`, `.Rmd` or `.ipynb`) and every script it uses.
